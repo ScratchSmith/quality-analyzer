@@ -1,5 +1,5 @@
-dist*/
-lib/
-tools/
+/dist*/
+/lib/
+/tools/
 instalador/salida/
 __pycache__/
