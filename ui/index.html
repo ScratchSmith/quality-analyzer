@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Quality Analyzer</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://media.qualityanalyzer.example; media-src https://media.qualityanalyzer.example blob:; connect-src https://media.qualityanalyzer.example">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><img src="logo.png" alt=""><b>Quality Analyzer</b>
+<nav><button data-tab="analyze" data-t="analyze"></button><button data-tab="compare" data-t="compare"></button></nav>
+<div class="meter"><span role="status"></span><canvas width="852" height="104" aria-hidden="true"></canvas></div><div class="lufs" data-tip="lufs"><b>—</b><small>LUFS</small></div><div class="lang"><button data-l="es" lang="es">ES</button><button data-l="en" lang="en">EN</button></div></header>
+<main id="empty"><div class="drop"><img src="logo.png" alt=""><h1 data-t="drop"></h1><p class="mut" data-t="dropSub"></p><div class="bar"><button class="pri" data-do="add" data-t="add"></button><button class="sec" data-do="folder" data-t="folder"></button></div></div></main>
+<main id="list"><section class="left"><div class="bar"><button class="pri" data-do="add" data-t="add"></button><button class="sec" data-do="folder" data-t="folder"></button><button class="sec end" data-do="save" data-t="save"></button><button class="sec" data-do="clear" data-t="clear"></button></div>
+<div class="filters"></div><div class="prog" hidden><i><u></u></i><span></span><button class="sec" data-do="stop" data-t="stop"></button></div><div class="rows" tabindex="-1"></div></section><section class="detail"></section></main>
+<main id="compare"><section class="cmp"><div class="pair"><button class="file" data-slot="a"></button><span class="mut" aria-hidden="true">→</span><button class="file" data-slot="b"></button></div><div class="out" aria-live="polite"></div></section></main>
+<dialog aria-labelledby="ft"><h1 id="ft" data-ft="title"></h1><p class="mut" data-ft="sub"></p><textarea spellcheck="false"></textarea><small data-ft="note"></small><p class="err bad" role="alert"></p><div class="go"><button class="pri" data-go="github">GitHub</button><button class="alt" data-go="instagram">Instagram</button><button class="alt" data-go="x">X</button><button class="sec" data-close data-ft="cancel"></button></div></dialog>
+<div class="toast" role="status"></div><audio preload="auto" crossorigin="anonymous"></audio><script src="app.js"></script></body></html>

@@ -1,0 +1,15 @@
+name: "💡 I have an idea (English)"
+description: Something that would save you work when prepping a set.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What feels like a chore or wastes your time?
+      description: Tell me the problem before the solution; sometimes we find something better together.
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: How do you picture it?
+      description: Not sure yet? Leave it blank.

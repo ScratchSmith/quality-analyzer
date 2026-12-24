@@ -1,0 +1,30 @@
+name: "🔍 Something's off (English)"
+description: A strange verdict, a crash, or anything that doesn't work the way you expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Thanks for lending a paw  ฅ^•ﻌ•^ฅ**  It takes a minute. This page is public: no need to add personal details or attach the music.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What happened?
+      options: ["The verdict looks wrong", "The comparison looks wrong", "It won't open, closes or shows an error", "A problem with the sound", "Something else"]
+    validations: { required: true }
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary from the app
+      description: In the app, click "Doesn't add up?", choose GitHub and paste the text here. If it won't open, tell me which version you downloaded.
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where did the file come from?
+      options: ["I bought it from a store", "The artist or label sent it to me", "From a streaming service", "I converted it myself", "I don't know", "It's not about a file"]
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to see?
+      description: In your own words. If you know why the file is good or bad, tell me.
+    validations: { required: true }

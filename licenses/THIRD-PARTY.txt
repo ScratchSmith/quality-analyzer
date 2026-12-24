@@ -1,0 +1,15 @@
+Quality Analyzer is Copyright (C) 2026 ScratchSmith, released under the GNU General Public License,
+version 3 or later (see LICENSE.txt). Source code: https://github.com/ScratchSmith/quality-analyzer
+
+It includes the following third-party software:
+
+FFmpeg n9.1-58-gdc3fa0e87b (LGPL version 3) - ffmpeg-LGPLv3.txt
+  Used as separate programs (engine\ffmpeg.exe, engine\ffprobe.exe and their DLLs), unmodified. You may replace them.
+  Binaries: https://github.com/BtbN/FFmpeg-Builds  (ffmpeg-n9.1-latest-win64-lgpl-shared-9.1.zip, 2026-12-24)
+            SHA-256 68a85f0c914bf141c19490c1dc31a27a1b8b8559037e59a0afea9143a3871ef7
+  Source:   https://github.com/FFmpeg/FFmpeg/tree/dc3fa0e87b48589707bc623570a95329e43e1021
+  Libraries inside it and how it is built: https://github.com/BtbN/FFmpeg-Builds/tree/master/scripts.d
+Python 3.14 (PSF License) - python.txt
+NumPy 2.5.5 (BSD 3-Clause and others) - numpy\
+PyInstaller 6.22.3 bootloader (GPLv2 or later, with an exception that allows distributing the result) - pyinstaller.txt
+Microsoft Edge WebView2 SDK 1.0.4370.26 (BSD 3-Clause) - webview2.txt

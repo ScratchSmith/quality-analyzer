@@ -1,0 +1,15 @@
+name: "💡 Tengo una idea (español)"
+description: Algo que te ahorraría trabajo al preparar una sesión.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué te da pereza o te hace perder tiempo?
+      description: Cuéntame el problema antes que la solución; a veces sale algo mejor entre los dos.
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Cómo te lo imaginas?
+      description: Si no lo tienes claro, déjalo en blanco.

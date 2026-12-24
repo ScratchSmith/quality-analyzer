@@ -1,0 +1,30 @@
+name: "🔍 Algo no cuadra (español)"
+description: Un veredicto raro, un fallo o algo que no va como esperabas.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Gracias por echar una mano  ฅ^•ﻌ•^ฅ**  Es un minuto. Esta página es pública: no hace falta que pongas datos tuyos ni que adjuntes la música.
+  - type: dropdown
+    id: que
+    attributes:
+      label: ¿Qué ha pasado?
+      options: ["El veredicto no me cuadra", "La comparación no me cuadra", "No se abre, se cierra o da error", "Problema con el sonido", "Otra cosa"]
+    validations: { required: true }
+  - type: textarea
+    id: resumen
+    attributes:
+      label: Resumen del programa
+      description: En el programa, pulsa «¿No te cuadra?», elige GitHub y pega aquí el texto. Si no se abre, dime qué versión descargaste.
+  - type: dropdown
+    id: origen
+    attributes:
+      label: ¿De dónde venía el archivo?
+      options: ["Lo compré en una tienda", "Me lo pasó el artista o el sello", "De un servicio de streaming", "Lo convertí yo", "No lo sé", "No tiene que ver con un archivo"]
+  - type: textarea
+    id: esperabas
+    attributes:
+      label: ¿Qué esperabas que saliera?
+      description: Con tus palabras. Si sabes por qué el archivo es bueno o malo, cuéntamelo.
+    validations: { required: true }
