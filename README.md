@@ -96,6 +96,12 @@ If a verdict looks wrong to you, I want to know: that's how it gets better. Clic
 
 <br>
 
+## ⋆˚✿˖° &nbsp; Did it save you some time?
+
+Quality Analyzer is free, and so is everything I release here. If it kept a bad file out of your set and you'd like to give something back, you can **[support ScratchSmith on Patreon](https://www.patreon.com/ScratchSmith)**. You'll help me build the next tool, and some tiers get to try new versions early, before they come out here for everyone.
+
+<br>
+
 <p align="center"><b>See you in the booth</b> &nbsp; ฅ^•ﻌ•^ฅ</p>
 
 <p align="center"><sub>Open source under the <a href="LICENSE">GPL v3</a> or later. <a href="BUILDING.md">How to build it</a>.<br>Built with <a href="https://ffmpeg.org">FFmpeg</a> (LGPL v3), Python and NumPy. Their licenses come with the app, in the <code>licenses</code> folder.</sub></p>
